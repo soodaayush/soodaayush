@@ -2,7 +2,7 @@
 
 I'm a **Software Engineering** student at the **University of Waterloo**!
 
-- **Currently Focusing On:** Data Structures & Algorithms, Machine Learning, and scalable system design.
+- **Currently Focusing On:** High Performance Computing, Machine Learning, and scalable system design.
 - **Beyond Coding:** I'm deeply interested in mathematics, geopolitics, and training Brazilian Jiu-Jitsu.
 - **Connect with me:** [Portfolio](https://aayushsood.com/) | [LinkedIn](https://linkedin.com/in/soodaayush) | [Email](mailto:aayush.sood@uwaterloo.ca)
 
