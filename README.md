@@ -11,6 +11,13 @@ Software engineering at Waterloo. Core developer on [UWHPC](https://uwhpc.com).
 - [IWKids](https://github.com/soodaayush/IWKids): makes ER visits easier on kids, 2nd of 24 at a youth AI pitch competition
 - [6502 computer](https://github.com/soodaayush/6502-project): a working computer on a breadboard, programmed in assembly
 
+<samp>/ other stuff i've done</samp>
+
+- taught Python for Stanford's Code in Place, twice, while in high school
+- co-chaired the Waterloo Engineering Competition in my first term
+- won a Schulich Leader Scholarship
+- sat on the student council advising Nova Scotia's education minister
+
 <samp>/ interests</samp>
 
 Reading, geopolitics, and Brazilian Jiu-Jitsu.
