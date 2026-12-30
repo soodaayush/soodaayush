@@ -1,6 +1,3 @@
-# Aayush Sood
-
-
 Software engineering at Waterloo. Core developer on [UWHPC](https://uwhpc.com).
 
 <samp>/ things i've built</samp>
